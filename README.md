@@ -13,13 +13,12 @@ Get the latest version from the **[Releases page](https://github.com/fidele07/Ra
 | Mac with Apple Silicon (M1 and newer) | `RadarSitingStudio-<version>-macos.zip` |
 | Mac with Intel processor | `RadarSitingStudio-<version>-macos-intel.zip` |
 
-The same page has the User Guide and the Installation and Configuration Guide (Word files).
-
 ## Installing and updating
 
 - **Windows:** run the installer. If Windows shows "Windows protected your PC", choose **More info → Run anyway** (the installer is not code-signed yet).
 - **Updating:** install the new version over the one you have. Your settings, projects and licence are kept. Inside the program, the **Updates** box (bottom of the left panel) tells you when a new version is here.
-- Step-by-step instructions for every system are in the Installation and Configuration Guide.
+- **Linux:** unpack the file and start `RadarSitingStudio` inside the unpacked folder.
+- **Mac:** unpack the file and move `RadarSitingStudio.app` to Applications. The first time, allow it under System Settings → Privacy & Security.
 
 ## Editions and licences
 
