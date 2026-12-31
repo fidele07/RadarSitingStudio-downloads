@@ -23,7 +23,7 @@ The same page has the User Guide and the Installation and Configuration Guide (W
 
 ## Editions and licences
 
-Without a licence the program runs as the **Basic** edition (one radar, coverage map, map image and Google Earth export). The **Silver** and **Pro** editions are unlocked by a licence file from Climascope Labs: in the program, open the **Licence** box, press **Copy code**, and send the code to Climascope Labs.
+Without a licence the program runs as the **Basic** edition (one radar, coverage map and map image export). The **Silver** and **Pro** editions are unlocked by a licence file from Climascope Labs: in the program, open the **Licence** box, press **Copy code**, and send the code to Climascope Labs.
 
 Use of the software is subject to the licence agreement shown by the installer. If you use maps, images or reports made with RadarSiting Studio in a publication, please cite it as that agreement describes.
 
