@@ -13,6 +13,8 @@ Get the latest version from the **[Releases page](https://github.com/fidele07/Ra
 | Mac with Apple Silicon (M1 and newer) | `RadarSitingStudio-<version>-macos.zip` |
 | Mac with Intel processor | `RadarSitingStudio-<version>-macos-intel.zip` |
 
+The short guide **[Getting Started](https://github.com/fidele07/RadarSitingStudio-downloads/releases/latest/download/RadarSitingStudio_Getting_Started.docx)** (Word, 3 pages) covers installing, a first coverage map, saving it and loading a licence.
+
 ## Installing and updating
 
 - **Windows:** run the installer. If Windows shows "Windows protected your PC", choose **More info → Run anyway** (the installer is not code-signed yet).
