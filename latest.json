@@ -1,12 +1,12 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "released": "2026-12-31",
-  "notes": "Google Earth (KMZ) export is now part of the Silver and Pro editions only.",
+  "notes": "The program opens with a neutral example radar. Google Earth (KMZ) export is part of the Silver and Pro editions.",
   "downloads": {
-    "windows": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/download/v1.0.2/RadarSitingStudio-Setup-1.0.2.exe",
-    "linux": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/download/v1.0.2/RadarSitingStudio-1.0.2-linux-x86_64.tar.gz",
-    "macos": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/download/v1.0.2/RadarSitingStudio-1.0.2-macos.zip",
-    "macos-intel": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/download/v1.0.2/RadarSitingStudio-1.0.2-macos-intel.zip"
+    "windows": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/download/v1.0.3/RadarSitingStudio-Setup-1.0.3.exe",
+    "linux": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/download/v1.0.3/RadarSitingStudio-1.0.3-linux-x86_64.tar.gz",
+    "macos": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/download/v1.0.3/RadarSitingStudio-1.0.3-macos.zip",
+    "macos-intel": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/download/v1.0.3/RadarSitingStudio-1.0.3-macos-intel.zip"
   },
   "page": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/latest"
 }
