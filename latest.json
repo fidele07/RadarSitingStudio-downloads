@@ -1,12 +1,12 @@
 {
-  "version": "1.0.1",
-  "released": "2026-12-29",
-  "notes": "Sharper 3D ground, an Updates box, licences for several computers, and the licence agreement in the installer.",
+  "version": "1.0.2",
+  "released": "2026-12-31",
+  "notes": "Google Earth (KMZ) export is now part of the Silver and Pro editions only. The guides are updated.",
   "downloads": {
-    "windows": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/download/v1.0.1/RadarSitingStudio-Setup-1.0.1.exe",
-    "linux": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/download/v1.0.1/RadarSitingStudio-1.0.1-linux-x86_64.tar.gz",
-    "macos": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/download/v1.0.1/RadarSitingStudio-1.0.1-macos.zip",
-    "macos-intel": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/download/v1.0.1/RadarSitingStudio-1.0.1-macos-intel.zip"
+    "windows": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/download/v1.0.2/RadarSitingStudio-Setup-1.0.2.exe",
+    "linux": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/download/v1.0.2/RadarSitingStudio-1.0.2-linux-x86_64.tar.gz",
+    "macos": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/download/v1.0.2/RadarSitingStudio-1.0.2-macos.zip",
+    "macos-intel": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/download/v1.0.2/RadarSitingStudio-1.0.2-macos-intel.zip"
   },
   "page": "https://github.com/fidele07/RadarSitingStudio-downloads/releases/latest"
 }
